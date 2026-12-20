@@ -6,7 +6,7 @@ popudocus is the open source line of documentation tools for hardware projects b
 
 ## Acerca de
 
-popudocus es la línea de herramientas de código abierto para documentar proyectos de hardware de [piruetas](https://piruetas.xyz), parte de la tesis popusintesintesis. Su sitio es una sección de popusintesintesis: <https://piruetas.xyz/popusintesintesis/#popudocus>, y se arma en [piruetasxyz/popusintesintesis](https://github.com/piruetasxyz/popusintesintesis).
+popudocus es la línea de herramientas de fuente abierta para documentar proyectos de hardware de [piruetas](https://piruetas.xyz), parte de la tesis popusintesintesis. Su sitio es una sección de popusintesintesis: <https://piruetas.xyz/popusintesintesis/#popudocus>, y se arma en [piruetasxyz/popusintesintesis](https://github.com/piruetasxyz/popusintesintesis).
 
 - `index.html`: redirige a esa sección.
 - `.github/workflows/publicar.yml`: publica la redirección.
